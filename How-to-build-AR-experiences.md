@@ -8,12 +8,12 @@ Browsers are shipping experimental AR extensions of the WebXR specification. You
 - Browser, device compatibility and necessary flags.
 - Link to quick start examples
 
-# ar.js
+# AR.js
 
-[ar.js](https://github.com/jeromeetienne/AR.js/blob/master/README.md) is based on a JavaScript implementation of [ARToolKit](https://github.com/artoolkitx/jsartoolkit5) providing marker and images based tracking using the smartphone's built-in camera. 
+[AR.js](https://github.com/AR-js-org/AR.js/) is based on a JavaScript implementation of [ARToolKit](https://github.com/artoolkitx/jsartoolkit5), and renders content with A-Frame and three.js. It features Image Tracking, Location Based AR and Marker based AR, using the smartphone's built-in camera. It runs on every mobile device supporting WebRTC and WebGL (iOS with iOS 11 or newer and Android devices from last ~6 years).
+​
 
-- Link to quick start example
-- Known limitations?
+The [new official documentation](https://github.com/AR-js-org/AR.js-Docs) containing code samples to get you started. Code is available on the [AR.js code repository](https://github.com/AR-js-org/AR.js/) and contributing bug reports and fixes is super appreciated.
 
 # 8th Wall
 
